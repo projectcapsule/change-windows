@@ -903,42 +903,42 @@
         }
       }
     },
-    "nodejs@24.21.0": {
-      "last_modified": "2026-10-08T19:21:32Z",
-      "plugin_version": "0.0.5",
-      "resolved": "github:NixOS/nixpkgs/8edc0c72e3a38faf5434e40d1f19431125fe4b30#nodejs",
+    "nodejs@26.13.0": {
+      "last_modified": "2026-11-11T14:42:58Z",
+      "plugin_version": "0.0.6",
+      "resolved": "github:NixOS/nixpkgs/9397dcb09c9598a33509fbc0cce699bd4e6c84d5#nodejs_26",
       "source": "devbox-search",
-      "version": "24.21.0",
+      "version": "26.13.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/7cr3l1m9yyng2hscs8lj4x4bj0hm7908-nodejs-24.21.0",
+              "path": "/nix/store/47ib8dn2sz6s7b4kqfg4nb8v0qpk04k4-nodejs-26.13.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/7cr3l1m9yyng2hscs8lj4x4bj0hm7908-nodejs-24.21.0"
+          "store_path": "/nix/store/47ib8dn2sz6s7b4kqfg4nb8v0qpk04k4-nodejs-26.13.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/8lgcgi9riqm71v9ibjw5qjcwwr5nfm83-nodejs-24.21.0",
+              "path": "/nix/store/178agbzz38iggfplmy35arqi48vix4l5-nodejs-26.13.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/8lgcgi9riqm71v9ibjw5qjcwwr5nfm83-nodejs-24.21.0"
+          "store_path": "/nix/store/178agbzz38iggfplmy35arqi48vix4l5-nodejs-26.13.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/gxq2cd70i077rah1d4hkzc1lpq8q4pv8-nodejs-24.21.0",
+              "path": "/nix/store/26g2p0m5vzn3al7aq51vq32jcyp67b96-nodejs-26.13.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/gxq2cd70i077rah1d4hkzc1lpq8q4pv8-nodejs-24.21.0"
+          "store_path": "/nix/store/26g2p0m5vzn3al7aq51vq32jcyp67b96-nodejs-26.13.0"
         }
       }
     },
