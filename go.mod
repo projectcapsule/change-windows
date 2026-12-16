@@ -3,7 +3,7 @@ module github.com/projectcapsule/schedule-action-controller
 go 1.27.1
 
 require (
-	github.com/go-openapi/jsonpointer v1.0.0
+	github.com/go-openapi/jsonpointer v1.0.3
 	github.com/google/cel-go v0.31.0
 	github.com/projectcapsule/capsule v0.15.2
 	github.com/prometheus/client_golang v1.25.0
