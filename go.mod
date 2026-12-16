@@ -4,7 +4,7 @@ go 1.27.1
 
 require (
 	github.com/go-openapi/jsonpointer v1.0.3
-	github.com/google/cel-go v0.31.0
+	github.com/google/cel-go v0.32.0
 	github.com/projectcapsule/capsule v0.16.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/robfig/cron/v3 v3.0.1
