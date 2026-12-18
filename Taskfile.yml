@@ -18,7 +18,7 @@ vars:
   BUILD_DIR: '{{.BUILD_DIR | default "bin"}}'
   ARTIFACTS: '{{.ARTIFACTS | default "artifacts"}}'
   KIND_CLUSTER: '{{.KIND_CLUSTER | default "scheduled-action-e2e"}}'
-  KIND_NODE_IMAGE: '{{.KIND_NODE_IMAGE | default "kindest/node:v1.36.1"}}'
+  KIND_NODE_IMAGE: '{{.KIND_NODE_IMAGE | default "kindest/node:v1.36.4"}}' # renovate: kind-node latest-1
   ENVTEST_K8S_VERSION: '{{.ENVTEST_K8S_VERSION | default "1.36.0"}}'
   ENVTEST_ASSETS_DIR: '{{.ENVTEST_ASSETS_DIR | default "bin/envtest"}}'
   GO_TEST_FLAGS: '{{.GO_TEST_FLAGS | default "-race"}}'
